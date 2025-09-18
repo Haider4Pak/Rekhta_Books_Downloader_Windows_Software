@@ -1,0 +1,3 @@
+pip install requests beautifulsoup4 pillow tqdm lxml img2pdf reportlab pyinstaller
+
+pyinstaller --onefile --windowed --icon=rekhta_logo.ico --clean rekhta_pdf_extractor_gui.py
